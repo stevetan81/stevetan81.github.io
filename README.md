@@ -1,17 +1,16 @@
 # Lu Tan — Personal Research Website
 
-A lightweight, responsive personal homepage for GitHub Pages, built with plain HTML and CSS.
+A simple academic-style personal website framework, built with plain HTML and CSS for GitHub Pages.
 
-## Preview
+## Pages
 
-Open `index.html` in a browser. GitHub Pages will publish it from `main` once enabled in repository settings.
+- `index.html` — Home, profile, recent news, and biography sections
+- `research.html` — Research interests and projects
+- `publications.html` — Publications and preprints
+- `contact.html` — Contact links
 
-## Customize
+The Teaching page is intentionally omitted. Replace the placeholder copy with your biography and academic information as you are ready.
 
-- Update the bio and research descriptions in `index.html`.
-- Replace the publications and projects placeholders with real work.
-- Adjust the visual style in `styles.css`.
+## Publish
 
-## Enable GitHub Pages
-
-In **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.
+In **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
